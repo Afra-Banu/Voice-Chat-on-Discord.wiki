@@ -1,11 +1,11 @@
 # `Voice Chat on Discord: A Quick Start Guide`
 
 # Table of Contents
-1. [What is Discord?](#What-is-Discord?)
-2. [What is Discord Voice Chat?](#What-is-Discord-Voice-Chat?)
-3. [How to Set Up Your Mic and Speakers](How-to-Set-Up-Your-Mic-and-Speakers?)
-4. [Test Your Mic](Test-Your-Mic)
-5. [Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)](#Choose-How-Your-Mic-Picks-Up-Your-Voice-(Voice-Activity-or-Push-to-Talk))
+1. [What is Discord?](#what-is-discord)
+2. [What is Discord Voice Chat?](#what-is-discord-voice-chat)
+3. [How to Set Up Your Mic and Speakers](#how-to-set-up-your-mic-and-speakers)
+4. [Test Your Mic](#test-your-mic)
+5. [Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)](#choose-how-your-mic-picks-up-your-voice-voice-activity-or-push-to-talk)
 4. [Join a Voice Channel](Join-a-Voice-Channel)
 
 ## `What is Discord?`
