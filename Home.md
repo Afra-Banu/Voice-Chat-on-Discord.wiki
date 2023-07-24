@@ -6,7 +6,7 @@
 3. [How to Set Up Your Mic and Speakers](#how-to-set-up-your-mic-and-speakers)
 4. [Test Your Mic](#test-your-mic)
 5. [Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)](#choose-how-your-mic-picks-up-your-voice-voice-activity-or-push-to-talk)
-4. [Join a Voice Channel](Join-a-Voice-Channel)
+4. [Join a Voice Channel](#join-a-voice-channel)
 
 ## `What is Discord?`
 Discord is a popular topic-based chat platform where you can share, collaborate, and talk with other Discord users on Discord servers.
