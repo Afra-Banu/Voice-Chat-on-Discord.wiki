@@ -3,10 +3,10 @@
 # Table of Contents
 1. [What is Discord?](#What-is-Discord?)
 2. [What is Discord Voice Chat?](#What-is-Discord-Voice-Chat?)
-3. How to Set Up Your Mic and Speakers
-4. Test Your Mic
-5. Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
-4. Join a Voice Channel
+3. [How to Set Up Your Mic and Speakers](How-to-Set-Up-Your-Mic-and-Speakers?)
+4. [Test Your Mic](Test-Your-Mic)
+5. [Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)](#Choose-How-Your-Mic-Picks-Up-Your-Voice-(Voice-Activity-or-Push-to-Talk))
+4. [Join a Voice Channel](Join-a-Voice-Channel)
 
 ## `What is Discord?`
 Discord is a popular topic-based chat platform where you can share, collaborate, and talk with other Discord users on Discord servers.
