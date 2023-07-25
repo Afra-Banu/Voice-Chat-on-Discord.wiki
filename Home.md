@@ -10,6 +10,8 @@
 
 ## `What is Discord?`
 Discord is a popular topic-based chat platform where you can share, collaborate, and talk with other Discord users on Discord servers.
+###### Figure 1. Discord chat in the #beginners topic of a server.
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/intro.png)
 
 ## `What is Discord Voice Chat?`
 Voice chat allows users to communicate and hear each other's voices. Instead of communicating via typing, voice chat helps free your hands while you game, work, or just hang out with friends online. Voice chat is available in voice channels and in voice calls.
@@ -18,18 +20,39 @@ After reading this document you will know how to: set up your mic and speakers, 
 
 ## `How to Set Up Your Mic and Speakers?`
 1. Navigate to User Settings.
+###### Figure 2. User Settings
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/navigate%20to%20user%20settings.png)
+
 2. Click Voice & Video under App Settings.
-3. Select your Input Device (Mic) from the Input Device dropdown menu.
-4. Select your Output Device (Speakers) from the Output Device dropdown menu.
+###### Figure 3. Voice & Video Settings
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/voice%20and%20video.png)
+
+3. Select your Input Device (Mic) from the Input Device dropdown menu [Figure 4.](#figure-4-inputoutput-device-settings)
+
+4. Select your Output Device (Speakers) from the Output Device dropdown menu [Figure 4.](#figure-4-inputoutput-device-settings)
+
+###### Figure 4. Input/Output Device Settings
+
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/adjust%20input%20output%20as%20necessary.png)
 
 ## `Test Your Mic`
 While not required to join voice chat, if you intend to talk in voice mic testing is recommended.
 
-1. Navigate to User Settings (Figure 2).
-2. Click Voice & Video under App Settings (Figure 3).
+1. Navigate to User Settings [Figure 2.](#figure-2-user-settings)
+2. Click Voice & Video under App Settings [Figure 3.](#figure-3-voice--video-settings)
 3. Click Let's Check and start speaking. Press Stop Testing to end your mic test.
+
+###### Figure 5. Mic test in progress.
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/mic%20test.gif)
+
 After you speak, your voice will be played back to you through your selected output device.
+
 4. Adjust your Input Volume (mic volume) and Output Volume (speaker volume) as necessary.
+
+###### Figure 6. Input/Output volume bars.
+
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/adjust%20input%20output%20as%20necessary%20(1).png)
+
 
 ## `Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)`
 Choose between your mic activating automatically while you speak or activating through a press of a button.
@@ -39,23 +62,51 @@ Choose between your mic activating automatically while you speak or activating t
 |Push to Talk (PPT)|Activates mic on press of a key or shortcut, similar to a walkie-talkie|
 
 ### Enable Voice Activity
-1. Navigate to User Settings.
-2. Click Voice & Video under App Settings.
+1. Navigate to User Settings [Figure 2.](#figure-2-user-settings)
+2. Click Voice & Video under App Settings [Figure 3.](#figure-3-voice--video-settings)
 3. Select Voice Activity under Input Mode.
+
+###### Figure 7. Voice Activity
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/voice%20activity.png)
+
 4. Ensure your mic is turned on.
 5. Speak into your mic to test input sensitivity (mic sensitivity).
 
+###### Figure 8. Mic testing input sensitivity.
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/input%20sensitivity%20test.gif)
+
 ### Enable Push to Talk
-1. Navigate to User Settings (Figure 2).
-2. Click Voice & Video under App Settings (Figure 3).
+1. Navigate to User Settings [Figure 2.](#figure-2-user-settings)
+2. Click Voice & Video under App Settings [Figure 3.](#figure-3-voice--video-settings)
 3. Select Push to Talk under Input Mode.
+
+###### Figure 9. Push to Talk
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/enable%20push%20to%20talk.png)
+
 4. Hover over the keyboard icon under Shortcut. Click Edit Keybind. Press a key on your keyboard to bind it as your push to talk button, also known as a keybinding, or shortcut. This is the button you hold down to activate your mic while speaking.
+
+###### Figure 10. Setting the ALT key as a keybinding or shortcut for Push to Talk.
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/shortcut%20keybinding%20creation.gif)
+
 5. Adjust the Push to Talk Release Delay bar as necessary. This bar indicates how long your mic remains activated after you stop pressing your keybind.
 
+###### Figure 11. Push to Talk Release Delay
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/push%20to%20talk%20release%20delay.png)
+
 ## `Join a Voice Channel`
-To join a voice channel you must be part of a Discord server with a voice channel you have access to. Learn how to join servers here. Voice channels are indicated by a speaker icon. If there is a lock on a speaker, you do not have permission to join that channel without administrator consent.
+To join a voice channel you must be part of a Discord server with a voice channel you have access to. Learn how to join servers [here](https://support.discord.com/hc/en-us/articles/360034842871-How-do-I-join-a-server-). Voice channels are indicated by a speaker icon. If there is a lock on a speaker, you do not have permission to join that channel without administrator consent.
+
+###### Figure 12. Voice channels, as indicated by a speaker icon. Notice the lock on the #Streaming Room speaker icon. This means you do not have permission to enter that channel.
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/voice%20channels.png)
+
 1. Click a channel with a speaker icon.
 2. Chat!
 3. Click Disconnect to leave the channel.
 
-<img src="https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/80482785-bf67eb80-894c-11ea-9bd5-9623eaabf13e.png" alt="Figure.1"></img>
+###### Figure 13. Location of disconnect button.
+![](https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/disconnect.png)
+
+
+> Disclaimer: This is example software documentation on GitHub Wiki for technical writing portfolio. It is not affiliated with Discord in any way.
+
+
