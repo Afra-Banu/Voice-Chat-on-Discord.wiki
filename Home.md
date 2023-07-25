@@ -57,3 +57,5 @@ To join a voice channel you must be part of a Discord server with a voice channe
 1. Click a channel with a speaker icon.
 2. Chat!
 3. Click Disconnect to leave the channel.
+
+<img src="https://github.com/Afra-Banu/Voice-Chat-on-Discord/blob/main/80482785-bf67eb80-894c-11ea-9bd5-9623eaabf13e.png" alt="Figure.1"></img>
